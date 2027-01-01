@@ -1,0 +1,15 @@
+# Build outputs & local caches
+N5Control-*/
+*.zip
+*.apk
+*.idsig
+*.jks
+*.keystore
+offline.txt
+peq-test.bin
+Desktop/unicorn.dll
+Android/app/build/
+Android/.gradle/
+.idea/
+.DS_Store
+Thumbs.db
